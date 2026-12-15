@@ -1,147 +1,131 @@
-👋 Hi, I'm Kennedy Simon
+<div align="center">
 
-🚀 About Me
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c0e12,100:171c24&height=180&text=Kennedy&fontSize=64&fontColor=e2b15a&fontAlignY=42&desc=Aspiring%20Software%20Engineer%20%C2%B7%20Mathematics%20Student&descAlignY=66&descSize=20&descColor=f6f1e7" width="100%" alt="Kennedy — Aspiring Software Engineer and Mathematics Student" />
 
-I'm a growing software developer with hands-on experience in frontend, backend web development, and blockchain, actively moving beyond beginner level through consistent practice and real projects.
+<a href="https://readme-typing-svg.demolab.com"><img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=500&size=22&pause=1200&color=E2B15A&center=true&vCenter=true&width=600&height=45&lines=Aspiring+Software+Engineer;Learning+DSA+in+public;Building+with+Java%2C+Python+and+JavaScript" alt="Aspiring Software Engineer · Learning DSA in public · Building with Java, Python and JavaScript" /></a>
 
-I’m not new to coding — I’ve built projects, worked with multiple languages, and understand core programming concepts. My focus is on strengthening fundamentals, writing cleaner code, and building scalable applications.
+<a href="https://ksimonjnr.github.io"><img src="https://img.shields.io/badge/Portfolio-ksimonjnr.github.io-e2b15a?style=for-the-badge&logo=googlechrome&logoColor=1c1408&labelColor=171c24" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/ksimonjnr"><img src="https://img.shields.io/badge/LinkedIn-ksimonjnr-e2b15a?style=for-the-badge&logo=linkedin&logoColor=1c1408&labelColor=171c24" alt="LinkedIn" /></a> <a href="https://x.com/KSimonJNR"><img src="https://img.shields.io/badge/X-%40KSimonJNR-e2b15a?style=for-the-badge&logo=x&logoColor=1c1408&labelColor=171c24" alt="X" /></a> <a href="https://github.com/KSimonJNR"><img src="https://img.shields.io/badge/GitHub-KSimonJNR-e2b15a?style=for-the-badge&logo=github&logoColor=1c1408&labelColor=171c24" alt="GitHub" /></a>
 
-I learn best by building, refactoring, and improving real-world projects rather than relying only on tutorials.
+</div>
 
-🌱 What I'm Learning
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c0e12,50:e2b15a,100:0c0e12&height=4&section=header" width="100%" alt="" />
 
-Frontend Web Development
+## 👋 Welcome
 
-HTML5, CSS3 (Responsive Design)
+Hi, I'm **Kennedy**. Welcome to my GitHub profile!
 
-JavaScript, TypeScript, React
+I'm a **300-level B.Tech. Mathematics student** at the **Federal University of Technology, Minna**, and an **aspiring Software Engineer**. I learn by building, testing and documenting my work, and I share my progress in public. Thanks for stopping by. Feel free to look around my repositories.
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c0e12,50:e2b15a,100:0c0e12&height=4&section=header" width="100%" alt="" />
 
-Backend Web Development
+## 🙋 About Me
 
-Node.js, Express.js
+I'm **Simon Kennedy Thomas**.
 
-SQL & Database management
+- 🎓 I'm a 300-level B.Tech. Mathematics student at the Federal University of Technology, Minna (FUT Minna), Niger State, Nigeria.
+- 💻 I'm an aspiring Software Engineer, focused on strong fundamentals and clean, well-tested code.
+- 🧠 I'm learning **Data Structures and Algorithms** and documenting my progress in a daily [#DSA / #100DaysOfCode series on X](https://x.com/KSimonJNR).
+- 🤖 I'm interested in **Artificial Intelligence** and **Machine Learning**, an area I'm building in through [CodeBridge AI](https://github.com/KSimonJNR/codebridge-ai).
+- 📈 I'm also interested in **technology business strategy**.
+- 🛠️ I'm learning and building with **Java**, **Python** and **JavaScript**.
+- 🌐 My portfolio: [ksimonjnr.github.io](https://ksimonjnr.github.io)
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c0e12,50:e2b15a,100:0c0e12&height=4&section=header" width="100%" alt="" />
 
-Blockchain Development
+## 🧰 Technologies and Tools
 
-Smart contracts using Cairo on StarkNet
+<div align="center">
 
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,html&theme=dark&perline=5" alt="Java, Python, JavaScript, TypeScript, HTML" />
+<img src="https://skillicons.dev/icons?i=css,react,tailwind,express,nodejs&theme=dark&perline=5" alt="CSS, React, Tailwind CSS, Express, Node.js" />
+<img src="https://skillicons.dev/icons?i=vite,supabase,git,github,githubactions&theme=dark&perline=5" alt="Vite, Supabase, Git, GitHub, GitHub Actions" />
 
+</div>
 
-🎯 Goals
+**Languages**
+Java · Python · JavaScript · TypeScript · Cairo
+*Student Result Management System · DSA-Journey · Paystream · CodeBridge AI*
 
-Become a full-stack developer with strong frontend and backend skills
+**Web**
+HTML · CSS · React · Tailwind CSS · Vite · Express · Node.js
+*CodeBridge AI · Paystream frontend*
 
-Build clean, responsive, and interactive web applications
+**Tools & platforms**
+Git · GitHub · GitHub Actions · pytest · Supabase · Scarb · Starknet
+*My public repositories*
 
-Grow into blockchain and Web3 development
+**AI**
+Gemini · Google AI Studio
+*CodeBridge AI*
 
-Contribute to open-source projects and collaborate with other developers
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c0e12,50:e2b15a,100:0c0e12&height=4&section=header" width="100%" alt="" />
 
+## 📂 Featured Projects
 
+### 🤖 [CodeBridge AI](https://github.com/KSimonJNR/codebridge-ai)
 
----
+An AI-powered open-source mentor built with Google AI Studio and Gemini to help Hacktoberfest participants understand code, analyze GitHub issues and make their first pull request. It's a TypeScript app with React and Vite on the client, an Express server, Tailwind CSS, and Supabase for sign-in and saved progress. This is the project where I'm building in AI/ML.
 
-🛠️ Tech Stack
+![TypeScript](https://img.shields.io/badge/TypeScript-e2b15a?style=flat-square&logo=typescript&logoColor=1c1408) ![React](https://img.shields.io/badge/React-e2b15a?style=flat-square&logo=react&logoColor=1c1408) ![Vite](https://img.shields.io/badge/Vite-e2b15a?style=flat-square&logo=vite&logoColor=1c1408) ![Express](https://img.shields.io/badge/Express-e2b15a?style=flat-square&logo=express&logoColor=1c1408) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-e2b15a?style=flat-square&logo=tailwindcss&logoColor=1c1408) ![Supabase](https://img.shields.io/badge/Supabase-e2b15a?style=flat-square&logo=supabase&logoColor=1c1408) ![Gemini](https://img.shields.io/badge/Gemini-e2b15a?style=flat-square&logo=googlegemini&logoColor=1c1408)
 
-💻 Languages & Frameworks
+### 🐍 [DSA-Journey](https://github.com/KSimonJNR/DSA-Journey)
 
-Comfortable / Actively Using
+My Python repository for learning Data Structures and Algorithms by implementing them and writing tests. So far it contains array basics (create, access, update, add, remove and traverse), linear search and binary search, each with pytest tests. A GitHub Actions workflow runs the tests on pushes and pull requests to `main`.
 
-HTML5
+![Python](https://img.shields.io/badge/Python-e2b15a?style=flat-square&logo=python&logoColor=1c1408) ![pytest](https://img.shields.io/badge/pytest-e2b15a?style=flat-square&logo=pytest&logoColor=1c1408) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-e2b15a?style=flat-square&logo=githubactions&logoColor=1c1408)
 
-CSS3 (Responsive Design)
+### ☕ [Student Result Management System](https://github.com/KSimonJNR/student-result-management-system)
 
-JavaScript
+A small Java program built around a `Student` class that stores a name and scores in mathematics, computer science and physics, then calculates the total, the average and a letter grade from A to F. I built it to practice object-oriented programming and software development fundamentals.
 
-Node.js & Express.js
+![Java](https://img.shields.io/badge/Java-e2b15a?style=flat-square&logo=openjdk&logoColor=1c1408) ![OOP](https://img.shields.io/badge/OOP-e2b15a?style=flat-square)
 
-Git & GitHub
+### 💸 [Paystream](https://github.com/KSimonJNR/paystream)
 
+A Cairo smart contract for streaming ERC-20 token payments on Starknet, with functions to create a stream, check a balance, withdraw and cancel. The repository also includes a mock ERC-20 token, Scarb configuration, deploy scripts, a browser page and a Node.js CLI for interacting with the contract, and a GitHub Actions workflow set up to build the contracts and run `scarb test`. The contract addresses and ABI files committed for the frontend are still placeholders.
 
-Learning & Improving
+![Cairo](https://img.shields.io/badge/Cairo-e2b15a?style=flat-square) ![Starknet](https://img.shields.io/badge/Starknet-e2b15a?style=flat-square) ![Scarb](https://img.shields.io/badge/Scarb-e2b15a?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-e2b15a?style=flat-square&logo=javascript&logoColor=1c1408) ![TypeScript](https://img.shields.io/badge/TypeScript-e2b15a?style=flat-square&logo=typescript&logoColor=1c1408)
 
-TypeScript
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c0e12,50:e2b15a,100:0c0e12&height=4&section=header" width="100%" alt="" />
 
-React
+## 🚀 My Learning Journey
 
-Python
+**Data Structures and Algorithms.** I share my progress in a daily [#DSA / #100DaysOfCode series on X](https://x.com/KSimonJNR). So far I've covered arrays, strings, stacks and queues, searching and sorting algorithms, linked lists, recursion, hash tables and trees, and I'm currently studying **Big O Notation**.
 
-C++
+**In code.** My [DSA-Journey](https://github.com/KSimonJNR/DSA-Journey) repository holds the implementations I've written and tested so far: array basics, linear search and binary search in Python, with pytest tests run by GitHub Actions.
 
-SQL
+**Mathematics.** Studying mathematics gives me a strong base for logical thinking, problem solving and algorithms.
 
-Cairo (StarkNet)
+**Building projects.** Alongside DSA, I practise with real projects: Java with the Student Result Management System, Cairo smart contracts with Paystream, and AI/ML with CodeBridge AI.
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c0e12,50:e2b15a,100:0c0e12&height=4&section=header" width="100%" alt="" />
 
-🎯 Focus Areas
+## 📊 GitHub Statistics
 
-Frontend Engineering (UI, UX, performance)
+<div align="center">
 
-Backend Development (APIs, Databases, Node.js)
+<img src="https://github-readme-stats.vercel.app/api?username=KSimonJNR&custom_title=Kennedy%27s%20GitHub%20Stats&show_icons=true&hide_rank=true&hide_border=true&bg_color=0c0e12&title_color=e2b15a&icon_color=e2b15a&text_color=f6f1e7" height="170" alt="Kennedy's GitHub stats" />
 
-JavaScript architecture & best practices
+<br />
 
-Web3 & Smart Contract Development
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=KSimonJNR&layout=compact&hide_border=true&bg_color=0c0e12&title_color=e2b15a&text_color=f6f1e7" height="170" alt="Most used languages" />
 
+</div>
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c0e12,50:e2b15a,100:0c0e12&height=4&section=header" width="100%" alt="" />
 
----
+## 🤝 Connect With Me
 
-📂 Featured Projects
+I'm always happy to connect, learn together and hear feedback.
 
-🧠 Quiz App
+<div align="center">
 
-An interactive quiz application built with HTML, CSS, and JavaScript.
+<a href="https://ksimonjnr.github.io"><img src="https://img.shields.io/badge/Portfolio-ksimonjnr.github.io-e2b15a?style=for-the-badge&logo=googlechrome&logoColor=1c1408&labelColor=171c24" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/ksimonjnr"><img src="https://img.shields.io/badge/LinkedIn-ksimonjnr-e2b15a?style=for-the-badge&logo=linkedin&logoColor=1c1408&labelColor=171c24" alt="LinkedIn" /></a> <a href="https://x.com/KSimonJNR"><img src="https://img.shields.io/badge/X-%40KSimonJNR-e2b15a?style=for-the-badge&logo=x&logoColor=1c1408&labelColor=171c24" alt="X" /></a> <a href="https://github.com/KSimonJNR"><img src="https://img.shields.io/badge/GitHub-KSimonJNR-e2b15a?style=for-the-badge&logo=github&logoColor=1c1408&labelColor=171c24" alt="GitHub" /></a>
 
-Dynamic questions and scoring
+<br /><br />
 
-Clean UI and responsive layout
+⭐ Thanks for visiting my profile!
 
-Focused on DOM manipulation and logic building
+</div>
 
-
-🌐 Learning Projects
-
-A collection of small projects focused on:
-
-Buttons, forms, and user input
-
-Image sliders and animations
-
-Smooth scrolling and loading effects
-
-
-(More projects coming as I learn and build 🚧)
-
-
----
-
-📈 How I Work
-
-✅ Learn the basics deeply
-
-🧩 Build small projects
-
-🔁 Refactor and improve
-
-📚 Ask questions and research
-
-🚀 Move to the next level
-
-
-I believe consistency beats speed, and real understanding comes from practice.
-
-
----
-
-🤝 Let's Connect
-
-GitHub: [GitHub Issues](https://github.com/KSimonJNR/KSimonJNR/issues) or email (simonkennedy2024@gmail.com).
-
-
-I'm always open to learning, collaboration, and feedback.
-
-> "Start small. Build consistently. Grow intentionally." ✨
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0c0e12,50:e2b15a,100:0c0e12&height=4&section=header" width="100%" alt="" />
