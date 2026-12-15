@@ -82,7 +82,7 @@ A small Java program built around a `Student` class that stores a name and score
 
 ### 💸 [Paystream](https://github.com/KSimonJNR/paystream)
 
-A Cairo smart contract for streaming ERC-20 token payments on Starknet, with functions to create a stream, check a balance, withdraw and cancel. The repository also includes a mock ERC-20 token, Scarb configuration, deploy scripts, a browser page, a Node.js CLI, and a GitHub Actions workflow that builds the contracts and runs `scarb test`.
+A Cairo smart contract for streaming ERC-20 token payments on Starknet, with functions to create a stream, check a balance, withdraw and cancel. The repository also includes a mock ERC-20 token, Scarb configuration, deploy scripts, a browser page and a Node.js CLI for interacting with the contract, and a GitHub Actions workflow set up to build the contracts and run `scarb test`. The contract addresses and ABI files committed for the frontend are still placeholders.
 
 ![Cairo](https://img.shields.io/badge/Cairo-e2b15a?style=flat-square) ![Starknet](https://img.shields.io/badge/Starknet-e2b15a?style=flat-square) ![Scarb](https://img.shields.io/badge/Scarb-e2b15a?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-e2b15a?style=flat-square&logo=javascript&logoColor=1c1408) ![TypeScript](https://img.shields.io/badge/TypeScript-e2b15a?style=flat-square&logo=typescript&logoColor=1c1408)
 
@@ -105,7 +105,6 @@ A Cairo smart contract for streaming ERC-20 token payments on Starknet, with fun
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=KSimonJNR&custom_title=Kennedy%27s%20GitHub%20Stats&show_icons=true&hide_rank=true&hide_border=true&bg_color=0c0e12&title_color=e2b15a&icon_color=e2b15a&text_color=f6f1e7" height="170" alt="Kennedy's GitHub stats" />
-<img src="https://streak-stats.demolab.com/?user=KSimonJNR&hide_border=true&background=0c0e12&stroke=c4893a&ring=e2b15a&fire=e2b15a&currStreakLabel=e2b15a&sideLabels=f6f1e7&currStreakNum=f6f1e7&sideNums=f6f1e7&dates=c4baab" height="170" alt="GitHub contribution streak" />
 
 <br />
 
