@@ -13,6 +13,8 @@
   &nbsp;
   <a href="https://x.com/KSimonJNR" target="_blank" rel="noopener noreferrer"><img align="center" src="https://cdn.simpleicons.org/x/white" alt="X" title="X: @KSimonJNR" height="32" width="32" /></a>
   &nbsp;
+  <a href="https://dev.to/ksimonjnr" target="_blank" rel="noopener noreferrer"><img align="center" src="https://cdn.simpleicons.org/devdotto/white" alt="dev.to" title="dev.to: ksimonjnr" height="32" width="32" /></a>
+  &nbsp;
   <a href="https://github.com/KSimonJNR" target="_blank" rel="noopener noreferrer"><img align="center" src="https://skillicons.dev/icons?i=github&theme=dark" alt="GitHub" title="GitHub" height="40" width="40" /></a>
 </p>
 <br/>
@@ -140,7 +142,7 @@ A Cairo smart contract for streaming ERC-20 token payments on Starknet, with fun
 <p align="center">I'm always happy to connect, learn together and hear feedback.</p>
 
 <p align="center">
-  <a href="https://ksimonjnr.github.io"><img src="https://img.shields.io/badge/Portfolio-ksimonjnr.github.io-e2b15a?style=for-the-badge&logo=googlechrome&logoColor=1c1408&labelColor=171c24" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/ksimonjnr"><img src="https://img.shields.io/badge/LinkedIn-ksimonjnr-e2b15a?style=for-the-badge&logo=linkedin&logoColor=1c1408&labelColor=171c24" alt="LinkedIn" /></a> <a href="https://x.com/KSimonJNR"><img src="https://img.shields.io/badge/X-%40KSimonJNR-e2b15a?style=for-the-badge&logo=x&logoColor=1c1408&labelColor=171c24" alt="X" /></a> <a href="https://github.com/KSimonJNR"><img src="https://img.shields.io/badge/GitHub-KSimonJNR-e2b15a?style=for-the-badge&logo=github&logoColor=1c1408&labelColor=171c24" alt="GitHub" /></a>
+  <a href="https://ksimonjnr.github.io"><img src="https://img.shields.io/badge/Portfolio-ksimonjnr.github.io-e2b15a?style=for-the-badge&logo=googlechrome&logoColor=1c1408&labelColor=171c24" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/ksimonjnr"><img src="https://img.shields.io/badge/LinkedIn-ksimonjnr-e2b15a?style=for-the-badge&logo=linkedin&logoColor=1c1408&labelColor=171c24" alt="LinkedIn" /></a> <a href="https://x.com/KSimonJNR"><img src="https://img.shields.io/badge/X-%40KSimonJNR-e2b15a?style=for-the-badge&logo=x&logoColor=1c1408&labelColor=171c24" alt="X" /></a> <a href="https://dev.to/ksimonjnr"><img src="https://img.shields.io/badge/dev.to-ksimonjnr-e2b15a?style=for-the-badge&logo=devdotto&logoColor=1c1408&labelColor=171c24" alt="dev.to" /></a> <a href="https://github.com/KSimonJNR"><img src="https://img.shields.io/badge/GitHub-KSimonJNR-e2b15a?style=for-the-badge&logo=github&logoColor=1c1408&labelColor=171c24" alt="GitHub" /></a>
 </p>
 
 <p align="center">⭐ Thanks for visiting my profile!</p>
